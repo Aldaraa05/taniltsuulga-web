@@ -1,0 +1,91 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: url("images/background.jpg");
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+table {
+  width: 80%;
+  margin: 30px auto;
+  border-collapse: collapse;
+  background: rgba(255, 255, 255, 0.95);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.header {
+  background: linear-gradient(45deg, #1e3c72, #2a5298);
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+.menu {
+  background: #111;
+  text-align: center;
+  padding: 15px;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  margin: 0 20px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.menu a:hover {
+  color: #00c3ff;
+}
+
+.content {
+  padding: 40px;
+  text-align: center;
+}
+
+.content img {
+  width: 250px;
+  border-radius: 15px;
+  margin: 20px 0;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+.footer {
+  background: #1e3c72;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+.info-table {
+  width: 90%;
+  margin: 20px auto;
+  border-collapse: collapse;
+}
+
+.info-table th,
+.info-table td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: center;
+}
+
+.info-table th {
+  background-color: #2a5298;
+  color: white;
+}
+
+.info-table tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+.info-table tr:hover {
+  background-color: #d6e4ff;
+}
+
+td a {
+  text-decoration: none;
+  color: #1e3c72;
+}
